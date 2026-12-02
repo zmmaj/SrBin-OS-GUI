@@ -11,6 +11,7 @@ Kako to izgleda mozete videti na donjim slikama.
 cini mi se da su svi GUI elementi zastupljeni.
 Inace GUI je pisan za SrBin OS verzija 2.. 
 
-Ovde nedostaju objasnjenja za funkcije, ali bice i njih cim budem imao vremena da ih napisem
+Ovde nedostaju objasnjenja za funkcije, ali bice i njih cim budem imao vremena da ih napisem..
+pff sad vidim da nedostaje  meni na desni klik.. ovih dana i to.. 
 HVala
 Zmaj-> ZmajSoft !
